@@ -1,0 +1,21 @@
+run_name: qwen25vl_baseline
+model_name: Qwen/Qwen2.5-VL-3B-Instruct
+dataset_name: lmms-lab/textvqa
+split: validation
+prompt_style: vanilla_short
+output_root: outputs
+batch_size: 1
+start_index: 0
+max_samples:
+resume: true
+save_every: 20
+max_ocr_tokens: 60
+device: auto
+seed: 42
+notes: "Baseline zero-shot prompt with short-answer constraint."
+generation:
+  max_new_tokens: 16
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+

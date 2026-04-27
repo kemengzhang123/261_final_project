@@ -1,0 +1,21 @@
+run_name: qwen25vl_ocr_reasoning
+model_name: Qwen/Qwen2.5-VL-3B-Instruct
+dataset_name: lmms-lab/textvqa
+split: validation
+prompt_style: ocr_reasoned_short
+output_root: outputs
+batch_size: 1
+start_index: 0
+max_samples: 256
+resume: true
+save_every: 20
+max_ocr_tokens: 60
+device: auto
+seed: 42
+notes: Prompt for silent evidence-based reasoning, but final short answer only.
+llm_judge_model: null
+generation:
+  max_new_tokens: 16
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0

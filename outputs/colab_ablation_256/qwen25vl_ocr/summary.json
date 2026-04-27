@@ -1,0 +1,66 @@
+{
+  "num_examples": 256,
+  "exact_match_accuracy": 0.8125,
+  "vqa_consensus_accuracy": 0.7669270833333334,
+  "bleu": 0.23383993013277357,
+  "meteor": 0.5783720055896733,
+  "rougeL": 0.8636971573667347,
+  "precision": 0.8702613467261905,
+  "recall": 0.8807508680555556,
+  "f1": 0.8703811851445125,
+  "per_category": {
+    "brand": {
+      "count": 35,
+      "exact_match_accuracy": 0.9142857142857143,
+      "f1": 0.9523809523809522
+    },
+    "color": {
+      "count": 2,
+      "exact_match_accuracy": 1.0,
+      "f1": 1.0
+    },
+    "location": {
+      "count": 3,
+      "exact_match_accuracy": 0.6666666666666666,
+      "f1": 0.6666666666666666
+    },
+    "number": {
+      "count": 28,
+      "exact_match_accuracy": 0.6428571428571429,
+      "f1": 0.7083333333333333
+    },
+    "other": {
+      "count": 16,
+      "exact_match_accuracy": 0.9375,
+      "f1": 0.9732142857142857
+    },
+    "person_name": {
+      "count": 27,
+      "exact_match_accuracy": 0.8148148148148148,
+      "f1": 0.8646464646464648
+    },
+    "price_quantity": {
+      "count": 4,
+      "exact_match_accuracy": 0.5,
+      "f1": 0.625
+    },
+    "what_reading": {
+      "count": 139,
+      "exact_match_accuracy": 0.8129496402877698,
+      "f1": 0.879381536787377
+    },
+    "yes_no": {
+      "count": 2,
+      "exact_match_accuracy": 1.0,
+      "f1": 1.0
+    }
+  },
+  "error_breakdown": {
+    "correct": 208,
+    "ocr_miss": 10,
+    "reasoning_failure": 15,
+    "near_miss": 9,
+    "ocr_confusion": 9,
+    "verbose_format_error": 5
+  }
+}

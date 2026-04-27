@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+*.log
+src/*.egg-info/
+outputs/*
+!outputs/colab_ablation_256/
+!outputs/colab_ablation_256/**
+261_final_report_handoff.zip
+textvqa_results.zip
+venv/
+.venv/

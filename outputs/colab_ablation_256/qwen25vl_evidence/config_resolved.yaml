@@ -1,0 +1,21 @@
+run_name: qwen25vl_evidence
+model_name: Qwen/Qwen2.5-VL-3B-Instruct
+dataset_name: lmms-lab/textvqa
+split: validation
+prompt_style: evidence_selection
+output_root: outputs
+batch_size: 1
+start_index: 0
+max_samples: 256
+resume: true
+save_every: 20
+max_ocr_tokens: 60
+device: auto
+seed: 42
+notes: Explicitly prioritize the OCR evidence most relevant to the question.
+llm_judge_model: null
+generation:
+  max_new_tokens: 16
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
