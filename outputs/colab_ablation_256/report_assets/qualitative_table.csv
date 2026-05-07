@@ -1,0 +1,4 @@
+Label,Question,Ground Truth,Baseline Pred,OCR+Reasoning Pred
+improved,how much for a can of skoal?,"['3.82', '$3.32', '3.82', '3.82', '3.82', '3.82', '$3.82', '3.82', '$3.82', '$3.82']",$4.52,$3.82
+regressed,what name is next to number 5?,"['dewasa', 'dewasa', 'dewasa', 'dewasa', 'alles was du willist', 'dewasa', 'dewasa', 'dewasa', 'dewasa', 'dewasa']",Dewasa,BTERNAK
+still_wrong,what is the time?,"['5:41', '5:41', '8:00', '5:41', '5:40', '5:41', '5:42', '5:41', '8:00', '5:41']",10:08,10:08
